@@ -42,3 +42,9 @@ Lass nicht zu, dass lästige administrative Aufgaben zum Flaschenhals deines Ges
 👉 **[Hol dir jetzt deine kostenlose Testversion von Kreativ.Management und erlebe 1-Klick-Invoicing & Auto-Mahnungen](https://jmp9.com/0a4c3622)**
 
 > 📝 **Hinweis:** Das System unterstützt perfekten plattformübergreifenden Web-Zugriff. Es müssen keine Dependencies installiert werden. In 5 Minuten nach der Registrierung läuft der Billing-Prozess für dein erstes Projekt einwandfrei.
+
+---
+
+## 🌍 Zero-Login Cross-Border Invoicing Alternative (No Monthly Subscription)
+
+- **[MilestoneInvoice](https://xbtsc.com/tools/milestone-invoice?utm_source=github_awesome)** - Zero-login cross-border freelance developer invoice generator with 1-click US W-8BEN (0% withholding) & EU/UK Reverse Charge VAT (Article 196) presets, milestone split billing, and Wise/ACH/IBAN payout rails ($0 core, optional $7.9 one-time Pro).
